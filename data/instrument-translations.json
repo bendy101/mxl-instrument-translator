@@ -1,0 +1,2479 @@
+{
+  "_comment": "MXL Translator instrument table. Edit freely; keys are matched case- and accent-insensitively. 'names' are full instrument names in any supported language, 'abbrs' are abbreviations. 'phrases' are exact whole-label overrides (highest priority). 'contextAbbrs' are ambiguous abbreviations only translated when the part's instrument is the given one. 'soloTitlePatterns' are regexes (case-insensitive) that, if found in the title or filename, keep all strings solo.",
+  "instruments": [
+    {
+      "id": "piccolo",
+      "en": "Piccolo",
+      "plural": "Piccolos",
+      "abbr": "Picc.",
+      "pluralAbbr": "Piccs.",
+      "family": "woodwind",
+      "names": [
+        "flautim",
+        "flautin",
+        "flauto piccolo",
+        "kleine flote",
+        "kleine floten",
+        "ottavino",
+        "petite flute",
+        "piccolo",
+        "piccolo flute",
+        "piccoloflote",
+        "piccolofluit",
+        "pikkolo",
+        "pikkolo flute",
+        "pikkoloflejt",
+        "pikkoloflojte",
+        "pikkoloflote",
+        "pikkolofløjt",
+        "pikkolofløyte",
+        "pikola",
+        "pikolo"
+      ],
+      "abbrs": [
+        "kl. fl."
+      ]
+    },
+    {
+      "id": "flute",
+      "en": "Flute",
+      "plural": "Flutes",
+      "abbr": "Fl.",
+      "pluralAbbr": "Fls.",
+      "family": "woodwind",
+      "names": [
+        "dwarsfluit",
+        "dwarsfluiten",
+        "flauta",
+        "flautas",
+        "flauti",
+        "flauto",
+        "flejt",
+        "flet",
+        "flet poprzeczny",
+        "flety",
+        "flojt",
+        "flote",
+        "floten",
+        "floyte",
+        "floyter",
+        "flute",
+        "flute traversiere",
+        "flutes",
+        "flutes traversieres",
+        "grande flute",
+        "grosse flote",
+        "grosse floten",
+        "querflote",
+        "querfloten",
+        "tvaerfloejte",
+        "tvaerfloejter",
+        "tverrflote"
+      ],
+      "abbrs": [
+        "fl",
+        "fl.",
+        "gr. fl."
+      ]
+    },
+    {
+      "id": "alto-flute",
+      "en": "Alto Flute",
+      "plural": "Alto Flutes",
+      "abbr": "A. Fl.",
+      "pluralAbbr": "A. Fls.",
+      "family": "woodwind",
+      "names": [
+        "altflojt",
+        "altflote",
+        "altfloten",
+        "altfloyte",
+        "altfluit",
+        "alto flute",
+        "alto flutes",
+        "flauta alto",
+        "flauta contralto",
+        "flauto alto",
+        "flauto contralto",
+        "flute alto",
+        "flute en sol"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "bass-flute",
+      "en": "Bass Flute",
+      "plural": "Bass Flutes",
+      "abbr": "B. Fl.",
+      "pluralAbbr": "B. Fls.",
+      "family": "woodwind",
+      "names": [
+        "basfluit",
+        "bass flute",
+        "bassflote",
+        "flauta baixo",
+        "flauta baja",
+        "flauto basso",
+        "flute basse"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "oboe",
+      "en": "Oboe",
+      "plural": "Oboes",
+      "abbr": "Ob.",
+      "pluralAbbr": "Obs.",
+      "family": "woodwind",
+      "names": [
+        "hautbois",
+        "hobo",
+        "hobos",
+        "obo",
+        "oboe",
+        "oboe ",
+        "oboen",
+        "oboer",
+        "oboes",
+        "oboi",
+        "oboje"
+      ],
+      "abbrs": [
+        "hbo.",
+        "hob.",
+        "ob."
+      ]
+    },
+    {
+      "id": "oboe-damore",
+      "en": "Oboe d'Amore",
+      "plural": "Oboes d'Amore",
+      "abbr": "Ob. d'Am.",
+      "pluralAbbr": "Ob. d'Am.",
+      "family": "woodwind",
+      "names": [
+        "hautbois d'amour",
+        "liebesoboe",
+        "obo d'amore",
+        "oboe d amore",
+        "oboe d'amore",
+        "oboe damore"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "english-horn",
+      "en": "English Horn",
+      "plural": "English Horns",
+      "abbr": "E. Hn.",
+      "pluralAbbr": "E. Hns.",
+      "family": "woodwind",
+      "names": [
+        "althobo",
+        "anglicky roh",
+        "cor anglais",
+        "corne ingles",
+        "corni inglesi",
+        "corno ingles",
+        "corno inglese",
+        "engelse hoorn",
+        "engelsk horn",
+        "engelska hornet",
+        "engelskhorn",
+        "engelski rog",
+        "englisch horn",
+        "englisches horn",
+        "englischhorn",
+        "english horn",
+        "english horns",
+        "rozhok angliyskiy"
+      ],
+      "abbrs": [
+        "c. a.",
+        "c. i.",
+        "cor. ing.",
+        "e. h.",
+        "e. hn.",
+        "engl. hn."
+      ]
+    },
+    {
+      "id": "bass-oboe",
+      "en": "Bass Oboe",
+      "plural": "Bass Oboes",
+      "abbr": "B. Ob.",
+      "pluralAbbr": "B. Obs.",
+      "family": "woodwind",
+      "names": [
+        "baritone oboe",
+        "bass oboe",
+        "heckelphon",
+        "heckelphone",
+        "oboe basso"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "clarinet",
+      "en": "Clarinet",
+      "plural": "Clarinets",
+      "abbr": "Cl.",
+      "pluralAbbr": "Cls.",
+      "family": "woodwind",
+      "names": [
+        "clarinet",
+        "clarineta",
+        "clarinete",
+        "clarinete ",
+        "clarinetes",
+        "clarinets",
+        "clarinette",
+        "clarinettes",
+        "clarinetti",
+        "clarinetto",
+        "klarinet",
+        "klarinett",
+        "klarinette",
+        "klarinetten",
+        "klarinetter",
+        "klarinety",
+        "klarnet"
+      ],
+      "abbrs": [
+        "cl.",
+        "clar.",
+        "kl.",
+        "klar."
+      ]
+    },
+    {
+      "id": "eb-clarinet",
+      "en": "E♭ Clarinet",
+      "plural": "E♭ Clarinets",
+      "abbr": "E♭ Cl.",
+      "pluralAbbr": "E♭ Cls.",
+      "family": "woodwind",
+      "names": [
+        "clarinetto piccolo",
+        "eb clarinet",
+        "es klarinette",
+        "petite clarinette"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "bass-clarinet",
+      "en": "Bass Clarinet",
+      "plural": "Bass Clarinets",
+      "abbr": "B. Cl.",
+      "pluralAbbr": "B. Cls.",
+      "family": "woodwind",
+      "names": [
+        "basklarinet",
+        "bass clarinet",
+        "bass clarinets",
+        "bassklarinett",
+        "bassklarinette",
+        "clarinete baixo",
+        "clarinete bajo",
+        "clarinette basse",
+        "clarinetto basso"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "contrabass-clarinet",
+      "en": "Contrabass Clarinet",
+      "plural": "Contrabass Clarinets",
+      "abbr": "Cb. Cl.",
+      "pluralAbbr": "Cb. Cls.",
+      "family": "woodwind",
+      "names": [
+        "clarinetto contrabbasso",
+        "contrabass clarinet",
+        "kontrabassklarinette"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "bassoon",
+      "en": "Bassoon",
+      "plural": "Bassoons",
+      "abbr": "Bsn.",
+      "pluralAbbr": "Bsns.",
+      "family": "woodwind",
+      "names": [
+        "basson",
+        "bassons",
+        "bassoon",
+        "bassoons",
+        "fagot",
+        "fagote",
+        "fagotes",
+        "fagott",
+        "fagotte",
+        "fagotten",
+        "fagotter",
+        "fagotti",
+        "fagotto",
+        "fagoty"
+      ],
+      "abbrs": [
+        "bsn.",
+        "bsson.",
+        "fa.",
+        "fag.",
+        "fg.",
+        "fgt."
+      ]
+    },
+    {
+      "id": "contrabassoon",
+      "en": "Contrabassoon",
+      "plural": "Contrabassoons",
+      "abbr": "Cbsn.",
+      "pluralAbbr": "Cbsns.",
+      "family": "woodwind",
+      "names": [
+        "contra bassoon",
+        "contra-fagotto",
+        "contrabassoon",
+        "contrafagot",
+        "contrafagote",
+        "contrafagott",
+        "contrafagotto",
+        "contrebasson",
+        "controfagotto",
+        "double bassoon",
+        "kontrafagot",
+        "kontrafagott"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "soprano-sax",
+      "en": "Soprano Saxophone",
+      "plural": "Soprano Saxophones",
+      "abbr": "S. Sax.",
+      "pluralAbbr": "S. Saxs.",
+      "family": "woodwind",
+      "names": [
+        "sassofono soprano",
+        "sax soprano",
+        "sopraansaxofoon",
+        "soprano sax",
+        "soprano saxophone",
+        "sopransaksofon",
+        "sopransaxophon"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "alto-sax",
+      "en": "Alto Saxophone",
+      "plural": "Alto Saxophones",
+      "abbr": "A. Sax.",
+      "pluralAbbr": "A. Saxs.",
+      "family": "woodwind",
+      "names": [
+        "alt-saxofoon",
+        "alto sax",
+        "alto saxophone",
+        "altsaksofon",
+        "altsaxophon",
+        "contralto saxophone",
+        "saksofon altowy",
+        "sassofono alto",
+        "sax alto"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "tenor-sax",
+      "en": "Tenor Saxophone",
+      "plural": "Tenor Saxophones",
+      "abbr": "T. Sax.",
+      "pluralAbbr": "T. Saxs.",
+      "family": "woodwind",
+      "names": [
+        "sassofono tenore",
+        "sax tenor",
+        "tenor sax",
+        "tenor saxophone",
+        "tenor-saxofoon",
+        "tenorsaksofon",
+        "tenorsaxophon"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "baritone-sax",
+      "en": "Baritone Saxophone",
+      "plural": "Baritone Saxophones",
+      "abbr": "Bar. Sax.",
+      "pluralAbbr": "Bar. Saxs.",
+      "family": "woodwind",
+      "names": [
+        "baritone sax",
+        "baritone saxophone",
+        "baritonsaxofoon",
+        "baritonsaxophon",
+        "barytonsaksofon",
+        "sassofono baritono",
+        "sax baryton"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "bass-sax",
+      "en": "Bass Saxophone",
+      "plural": "Bass Saxophones",
+      "abbr": "B. Sax.",
+      "pluralAbbr": "B. Saxs.",
+      "family": "woodwind",
+      "names": [
+        "bass sax",
+        "bass saxophone",
+        "bassesaxophon"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "recorder",
+      "en": "Recorder",
+      "plural": "Recorders",
+      "abbr": "Rec.",
+      "pluralAbbr": "Recs.",
+      "family": "woodwind",
+      "names": [
+        "blockflojt",
+        "blockflote",
+        "blockfloten",
+        "blokfluit",
+        "blokkfloyte",
+        "flauta de bisel",
+        "flauta dulce",
+        "flauti dolci",
+        "flauto dolce",
+        "flute a bec",
+        "recorder",
+        "recorders"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "horn",
+      "en": "Horn",
+      "plural": "Horns",
+      "abbr": "Hn.",
+      "pluralAbbr": "Hns.",
+      "family": "brass",
+      "names": [
+        "cor",
+        "cor d'harmonie",
+        "corni",
+        "corno",
+        "cors",
+        "cors d'harmonie",
+        "french horn",
+        "french horns",
+        "hoorn",
+        "hoorns",
+        "horn",
+        "horn ",
+        "horn i f",
+        "horns",
+        "lesny rog",
+        "trompa",
+        "trompas",
+        "valtogny",
+        "valtorna",
+        "valtovna",
+        "waldhorn",
+        "waldhorner",
+        "waltornia"
+      ],
+      "abbrs": [
+        "cn.",
+        "cor",
+        "cor.",
+        "hn.",
+        "hnr.",
+        "hns.",
+        "hrn."
+      ]
+    },
+    {
+      "id": "wagner-tuba",
+      "en": "Wagner Tuba",
+      "plural": "Wagner Tubas",
+      "abbr": "Wag. Tb.",
+      "pluralAbbr": "Wag. Tbs.",
+      "family": "brass",
+      "names": [
+        "basstuba wagner",
+        "tenortuba",
+        "tuben",
+        "wagner tuba",
+        "wagner tubas"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "trumpet",
+      "en": "Trumpet",
+      "plural": "Trumpets",
+      "abbr": "Tpt.",
+      "pluralAbbr": "Tpts.",
+      "family": "brass",
+      "names": [
+        "clarini",
+        "clarino",
+        "trabka",
+        "trabki",
+        "tromba",
+        "trombe",
+        "trompet",
+        "trompet ",
+        "trompeta",
+        "trompetas",
+        "trompete",
+        "trompete pt",
+        "trompeten",
+        "trompeter",
+        "trompette",
+        "trompettes",
+        "truba",
+        "trubka",
+        "trumpet",
+        "trumpets"
+      ],
+      "abbrs": [
+        "cln.",
+        "tpt.",
+        "tpts.",
+        "tr.",
+        "trp.",
+        "trpts."
+      ]
+    },
+    {
+      "id": "bass-trumpet",
+      "en": "Bass Trumpet",
+      "plural": "Bass Trumpets",
+      "abbr": "B. Tpt.",
+      "pluralAbbr": "B. Tpts.",
+      "family": "brass",
+      "names": [
+        "bass trumpet",
+        "basstrompete",
+        "tromba bassa",
+        "trompette basse"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "cornet",
+      "en": "Cornet",
+      "plural": "Cornets",
+      "abbr": "Cnt.",
+      "pluralAbbr": "Cnts.",
+      "family": "brass",
+      "names": [
+        "cornet",
+        "cornet a pistons",
+        "corneta",
+        "cornets",
+        "cornett",
+        "cornetta",
+        "cornette",
+        "cornetti a pistoni",
+        "kornet",
+        "kornett",
+        "piston",
+        "pistons"
+      ],
+      "abbrs": [
+        "cnt.",
+        "crt.",
+        "pist."
+      ]
+    },
+    {
+      "id": "flugelhorn",
+      "en": "Flugelhorn",
+      "plural": "Flugelhorns",
+      "abbr": "Flghn.",
+      "pluralAbbr": "Flghns.",
+      "family": "brass",
+      "names": [
+        "bugle",
+        "bugle a pistons",
+        "bugles",
+        "fiscorno",
+        "flicorno",
+        "flugelhorn",
+        "flugelhorns"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "trombone",
+      "en": "Trombone",
+      "plural": "Trombones",
+      "abbr": "Tbn.",
+      "pluralAbbr": "Tbns.",
+      "family": "brass",
+      "names": [
+        "posaune",
+        "posaunen",
+        "pozycja puzon",
+        "puzon",
+        "trombon",
+        "trombone",
+        "trombone ",
+        "tromboner",
+        "trombones",
+        "trombones es",
+        "trombones fr",
+        "tromboni"
+      ],
+      "abbrs": [
+        "pos.",
+        "tbn.",
+        "tbni.",
+        "tbns.",
+        "trb.",
+        "trbn."
+      ]
+    },
+    {
+      "id": "alto-trombone",
+      "en": "Alto Trombone",
+      "plural": "Alto Trombones",
+      "abbr": "A. Tbn.",
+      "pluralAbbr": "A. Tbns.",
+      "family": "brass",
+      "names": [
+        "alto trombone",
+        "altposaune",
+        "alttrombone",
+        "trombone alto",
+        "trombone alto es"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "tenor-trombone",
+      "en": "Tenor Trombone",
+      "plural": "Tenor Trombones",
+      "abbr": "T. Tbn.",
+      "pluralAbbr": "T. Tbns.",
+      "family": "brass",
+      "names": [
+        "tenor trombone",
+        "tenor trombones",
+        "tenorposaune",
+        "trombone tenor",
+        "trombone tenore"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "bass-trombone",
+      "en": "Bass Trombone",
+      "plural": "Bass Trombones",
+      "abbr": "B. Tbn.",
+      "pluralAbbr": "B. Tbns.",
+      "family": "brass",
+      "names": [
+        "bass trombone",
+        "bass trombones",
+        "bassposaune",
+        "basstrombone",
+        "bastrombone",
+        "trombone baixo",
+        "trombone basse",
+        "trombone basso"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "contrabass-trombone",
+      "en": "Contrabass Trombone",
+      "plural": "Contrabass Trombones",
+      "abbr": "Cb. Tbn.",
+      "pluralAbbr": "Cb. Tbns.",
+      "family": "brass",
+      "names": [
+        "contrabass trombone",
+        "kontrabassposaune"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "cimbasso",
+      "en": "Cimbasso",
+      "plural": "Cimbassi",
+      "abbr": "Cimb.",
+      "pluralAbbr": "Cimb.",
+      "family": "brass",
+      "names": [
+        "cimbassi",
+        "cimbasso"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "euphonium",
+      "en": "Euphonium",
+      "plural": "Euphoniums",
+      "abbr": "Euph.",
+      "pluralAbbr": "Euphs.",
+      "family": "brass",
+      "names": [
+        "bariton",
+        "baritone horn",
+        "baryton",
+        "bombardino",
+        "euphonio",
+        "euphonium",
+        "euphoniums",
+        "tenorhorn"
+      ],
+      "abbrs": [
+        "euph.",
+        "euph. bu."
+      ]
+    },
+    {
+      "id": "baritone",
+      "en": "Baritone",
+      "plural": "Baritones",
+      "abbr": "Bar.",
+      "pluralAbbr": "Bars.",
+      "family": "brass",
+      "names": [
+        "baritone",
+        "baritones"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "tuba",
+      "en": "Tuba",
+      "plural": "Tubas",
+      "abbr": "Tba.",
+      "pluralAbbr": "Tbas.",
+      "family": "brass",
+      "names": [
+        "bass tuba",
+        "basstuba",
+        "contrabass tuba",
+        "kontrabasstuba",
+        "tuba",
+        "tubas",
+        "tube",
+        "tuben bass"
+      ],
+      "abbrs": [
+        "tb.",
+        "tba.",
+        "tu."
+      ]
+    },
+    {
+      "id": "ophicleide",
+      "en": "Ophicleide",
+      "plural": "Ophicleides",
+      "abbr": "Oph.",
+      "pluralAbbr": "Ophs.",
+      "family": "brass",
+      "names": [
+        "oficleide",
+        "ophicleide",
+        "ophicleide ",
+        "ophikleide"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "natural-horn-historical",
+      "en": "Horn",
+      "plural": "Horns",
+      "abbr": "Hn.",
+      "pluralAbbr": "Hns.",
+      "family": "brass",
+      "names": [],
+      "abbrs": []
+    },
+    {
+      "id": "timpani",
+      "en": "Timpani",
+      "plural": "Timpani",
+      "abbr": "Timp.",
+      "pluralAbbr": "Timp.",
+      "family": "percussion",
+      "names": [
+        "kotly",
+        "pauke",
+        "pauken",
+        "pauker",
+        "pukor",
+        "timbale",
+        "timbalen",
+        "timbales",
+        "timbales classiques",
+        "timpani",
+        "timpano"
+      ],
+      "abbrs": [
+        "pk.",
+        "tim.",
+        "timp."
+      ]
+    },
+    {
+      "id": "percussion",
+      "en": "Percussion",
+      "plural": "Percussion",
+      "abbr": "Perc.",
+      "pluralAbbr": "Perc.",
+      "family": "percussion",
+      "names": [
+        "percusion",
+        "percussao",
+        "percussie",
+        "percussion",
+        "percussione",
+        "percussioni",
+        "percussions",
+        "perkuse",
+        "perkusja",
+        "perkusjon",
+        "schlagwerk",
+        "schlagzeug",
+        "slagverk",
+        "udarnyye"
+      ],
+      "abbrs": [
+        "perc",
+        "perc."
+      ]
+    },
+    {
+      "id": "snare",
+      "en": "Snare Drum",
+      "plural": "Snare Drums",
+      "abbr": "Sn. Dr.",
+      "pluralAbbr": "Sn. Drs.",
+      "family": "percussion",
+      "names": [
+        "caisse claire",
+        "caixa",
+        "caixa clara",
+        "caja",
+        "caja clara",
+        "kleine trom",
+        "kleine trommel",
+        "maly buben",
+        "militartrommel",
+        "ruhrtrommel",
+        "side drum",
+        "skarptromme",
+        "snare",
+        "snare drum",
+        "snare drums",
+        "tamburo",
+        "tamburo militare",
+        "tamburo piccolo",
+        "tamburo rullante",
+        "virveltrumma",
+        "werbel"
+      ],
+      "abbrs": [
+        "rull.",
+        "sd",
+        "sn. dr.",
+        "tamb. milit."
+      ]
+    },
+    {
+      "id": "bass-drum",
+      "en": "Bass Drum",
+      "plural": "Bass Drums",
+      "abbr": "B. Dr.",
+      "pluralAbbr": "B. Drs.",
+      "family": "percussion",
+      "names": [
+        "bas drum",
+        "basdrum",
+        "bass drum",
+        "bass drums",
+        "bombo",
+        "buben velky",
+        "gran cassa",
+        "grancassa",
+        "grosse caisse",
+        "grosse trommel",
+        "grote trom",
+        "stora trumman",
+        "stortromme"
+      ],
+      "abbrs": [
+        "b. dr.",
+        "bd",
+        "g. c.",
+        "g.c.",
+        "gc",
+        "gr. tr."
+      ]
+    },
+    {
+      "id": "concert-bass-drum",
+      "en": "Concert Bass Drum",
+      "plural": "Concert Bass Drums",
+      "abbr": "Con. BD",
+      "pluralAbbr": "Con. BD",
+      "family": "percussion",
+      "names": [
+        "concert bas-drum",
+        "concert bass drum",
+        "grosse caisse de concert"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "cymbals",
+      "en": "Cymbals",
+      "plural": "Cymbals",
+      "abbr": "Cym.",
+      "pluralAbbr": "Cym.",
+      "family": "percussion",
+      "names": [
+        "bciner",
+        "becken",
+        "bekkens",
+        "cimbaler",
+        "cymbal",
+        "cymbales",
+        "cymbals",
+        "piatti",
+        "piatto",
+        "platillos",
+        "pratos",
+        "talerze"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "suspended-cymbal",
+      "en": "Suspended Cymbal",
+      "plural": "Suspended Cymbals",
+      "abbr": "Susp. Cym.",
+      "pluralAbbr": "Susp. Cym.",
+      "family": "percussion",
+      "names": [
+        "cymbale suspendue",
+        "hangebecken",
+        "piatto sospeso",
+        "suspended cymbal"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "triangle",
+      "en": "Triangle",
+      "plural": "Triangles",
+      "abbr": "Trgl.",
+      "pluralAbbr": "Trgls.",
+      "family": "percussion",
+      "names": [
+        "triangel",
+        "triangle",
+        "triangles",
+        "triangoli",
+        "triangolo",
+        "triangulo",
+        "triangulo ",
+        "trojkat"
+      ],
+      "abbrs": [
+        "trgl.",
+        "tri."
+      ]
+    },
+    {
+      "id": "tambourine",
+      "en": "Tambourine",
+      "plural": "Tambourines",
+      "abbr": "Tamb.",
+      "pluralAbbr": "Tambs.",
+      "family": "percussion",
+      "names": [
+        "bebnem",
+        "pandeiro",
+        "pandereta",
+        "tamboerijn",
+        "tambour de basque",
+        "tambourine",
+        "tambourines",
+        "tambourino",
+        "tamburello",
+        "tamburin",
+        "tamburin ",
+        "tamburino"
+      ],
+      "abbrs": [
+        "tamb."
+      ]
+    },
+    {
+      "id": "glockenspiel",
+      "en": "Glockenspiel",
+      "plural": "Glockenspiels",
+      "abbr": "Glk.",
+      "pluralAbbr": "Glk.",
+      "family": "percussion",
+      "names": [
+        "campanelli",
+        "carillon glockenspiel",
+        "glockenspiel",
+        "jeu de timbres"
+      ],
+      "abbrs": [
+        "camp.",
+        "glk.",
+        "glock."
+      ]
+    },
+    {
+      "id": "xylophone",
+      "en": "Xylophone",
+      "plural": "Xylophones",
+      "abbr": "Xyl.",
+      "pluralAbbr": "Xyl.",
+      "family": "percussion",
+      "names": [
+        "ksylofon",
+        "xilofono",
+        "xylofon",
+        "xylofoon",
+        "xylophon",
+        "xylophone"
+      ],
+      "abbrs": [
+        "xyl."
+      ]
+    },
+    {
+      "id": "marimba",
+      "en": "Marimba",
+      "plural": "Marimbas",
+      "abbr": "Mrm.",
+      "pluralAbbr": "Mrm.",
+      "family": "percussion",
+      "names": [
+        "marimba",
+        "marimba (grand staff)",
+        "marimbas"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "vibraphone",
+      "en": "Vibraphone",
+      "plural": "Vibraphones",
+      "abbr": "Vib.",
+      "pluralAbbr": "Vib.",
+      "family": "percussion",
+      "names": [
+        "vibrafon",
+        "vibrafono",
+        "vibrafoon",
+        "vibraphon",
+        "vibraphone"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "tubular-bells",
+      "en": "Tubular Bells",
+      "plural": "Tubular Bells",
+      "abbr": "Tub. Bells",
+      "pluralAbbr": "Tub. Bells",
+      "family": "percussion",
+      "names": [
+        "buisklokken",
+        "campanas tubulares",
+        "campane",
+        "campane tubolari",
+        "cloches tubulaires",
+        "rohrenglocken",
+        "tubular bells"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "bells",
+      "en": "Bells",
+      "plural": "Bells",
+      "abbr": "Bells",
+      "pluralAbbr": "Bells",
+      "family": "percussion",
+      "names": [
+        "bells",
+        "campanas",
+        "cloches",
+        "glocken",
+        "klokken",
+        "klokker",
+        "sinos"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "chimes",
+      "en": "Chimes",
+      "plural": "Chimes",
+      "abbr": "Chm.",
+      "pluralAbbr": "Chm.",
+      "family": "percussion",
+      "names": [
+        "chimes"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "crotales",
+      "en": "Crotales",
+      "plural": "Crotales",
+      "abbr": "Crot.",
+      "pluralAbbr": "Crot.",
+      "family": "percussion",
+      "names": [
+        "antieke zimbeln",
+        "crotales",
+        "crotali",
+        "zimbeln"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "celesta-p",
+      "en": "Celesta",
+      "plural": "Celestas",
+      "abbr": "Cel.",
+      "pluralAbbr": "Cel.",
+      "family": "keyboard",
+      "names": [
+        "celesta",
+        "celesta ",
+        "celeste"
+      ],
+      "abbrs": [
+        "cel."
+      ]
+    },
+    {
+      "id": "tam-tam",
+      "en": "Tam-tam",
+      "plural": "Tam-tams",
+      "abbr": "Tam-t.",
+      "pluralAbbr": "Tam-t.",
+      "family": "percussion",
+      "names": [
+        "gong",
+        "gongen",
+        "tam tam",
+        "tam-tam",
+        "tamtam"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "castanets",
+      "en": "Castanets",
+      "plural": "Castanets",
+      "abbr": "Cast.",
+      "pluralAbbr": "Cast.",
+      "family": "percussion",
+      "names": [
+        "castagnette",
+        "castagnettes",
+        "castanets",
+        "castanholas",
+        "castanuelas",
+        "kastagnetten",
+        "kastanjetten",
+        "nacchere"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "wood-block",
+      "en": "Wood Block",
+      "plural": "Wood Blocks",
+      "abbr": "Wd. Bl.",
+      "pluralAbbr": "Wd. Bls.",
+      "family": "percussion",
+      "names": [
+        "blocchi di legno",
+        "holzblock",
+        "wood block",
+        "wood blocks"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "temple-block",
+      "en": "Temple Block",
+      "plural": "Temple Blocks",
+      "abbr": "Tmp. Bl.",
+      "pluralAbbr": "Tmp. Bls.",
+      "family": "percussion",
+      "names": [
+        "temple block",
+        "temple blocks"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "claves",
+      "en": "Claves",
+      "plural": "Claves",
+      "abbr": "Clv.",
+      "pluralAbbr": "Clv.",
+      "family": "percussion",
+      "names": [
+        "claves",
+        "clavi"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "maracas",
+      "en": "Maracas",
+      "plural": "Maracas",
+      "abbr": "Mar.",
+      "pluralAbbr": "Mar.",
+      "family": "percussion",
+      "names": [
+        "maracas"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "guiro",
+      "en": "Guiro",
+      "plural": "Guiros",
+      "abbr": "Gui.",
+      "pluralAbbr": "Gui.",
+      "family": "percussion",
+      "names": [
+        "guiro"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "shaker",
+      "en": "Shaker",
+      "plural": "Shakers",
+      "abbr": "Sh.",
+      "pluralAbbr": "Sh.",
+      "family": "percussion",
+      "names": [
+        "shaker"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "cowbell",
+      "en": "Cowbell",
+      "plural": "Cowbells",
+      "abbr": "Cwb.",
+      "pluralAbbr": "Cwb.",
+      "family": "percussion",
+      "names": [
+        "almglocke",
+        "campanaccio",
+        "cowbell",
+        "cowbells"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "bongos",
+      "en": "Bongos",
+      "plural": "Bongos",
+      "abbr": "Bon.",
+      "pluralAbbr": "Bon.",
+      "family": "percussion",
+      "names": [
+        "bongo",
+        "bongos"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "congas",
+      "en": "Congas",
+      "plural": "Congas",
+      "abbr": "Cga.",
+      "pluralAbbr": "Cga.",
+      "family": "percussion",
+      "names": [
+        "conga",
+        "congas",
+        "tumbadora"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "drum-kit",
+      "en": "Drum Kit",
+      "plural": "Drum Kits",
+      "abbr": "Dr. Kit",
+      "pluralAbbr": "Dr. Kit",
+      "family": "percussion",
+      "names": [
+        "bateria",
+        "batteria",
+        "batterie",
+        "drum kit",
+        "drum kits",
+        "drum set",
+        "drumset",
+        "drumstel",
+        "schlagzeug set"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "anvil",
+      "en": "Anvil",
+      "plural": "Anvils",
+      "abbr": "Anv.",
+      "pluralAbbr": "Anv.",
+      "family": "percussion",
+      "names": [
+        "aambeeld",
+        "amboss",
+        "anvil",
+        "anvils",
+        "enclume",
+        "incudine",
+        "yunque"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "sleigh-bells",
+      "en": "Sleigh Bells",
+      "plural": "Sleigh Bells",
+      "abbr": "Sl. Bells",
+      "pluralAbbr": "Sl. Bells",
+      "family": "percussion",
+      "names": [
+        "cascabeles",
+        "grelots",
+        "schellen",
+        "sleigh bells",
+        "sonagli"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "jingles",
+      "en": "Jingles",
+      "plural": "Jingles",
+      "abbr": "Jing.",
+      "pluralAbbr": "Jing.",
+      "family": "percussion",
+      "names": [
+        "jingles"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "thunder-machine",
+      "en": "Thunder Machine",
+      "plural": "Thunder Machines",
+      "abbr": "Thnd. Mch.",
+      "pluralAbbr": "Thnd. Mch.",
+      "family": "percussion",
+      "names": [
+        "donnermaschine",
+        "thunder machine"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "wind-machine",
+      "en": "Wind Machine",
+      "plural": "Wind Machines",
+      "abbr": "Wnd. Mch.",
+      "pluralAbbr": "Wnd. Mch.",
+      "family": "percussion",
+      "names": [
+        "eolifono",
+        "wind machine",
+        "windmaschine"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "whip",
+      "en": "Whip",
+      "plural": "Whips",
+      "abbr": "Whip",
+      "pluralAbbr": "Whip",
+      "family": "percussion",
+      "names": [
+        "frusta",
+        "holzklapper",
+        "whip"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "ratchet",
+      "en": "Ratchet",
+      "plural": "Ratchets",
+      "abbr": "Rat.",
+      "pluralAbbr": "Rat.",
+      "family": "percussion",
+      "names": [
+        "carraca",
+        "crecelle",
+        "raganella",
+        "ratchet",
+        "ratsche"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "cannon",
+      "en": "Cannon",
+      "plural": "Cannons",
+      "abbr": "Can.",
+      "pluralAbbr": "Can.",
+      "family": "percussion",
+      "names": [
+        "cannon",
+        "cannone",
+        "cannons",
+        "kanone"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "tabor",
+      "en": "Tabor",
+      "plural": "Tabors",
+      "abbr": "Tab.",
+      "pluralAbbr": "Tab.",
+      "family": "percussion",
+      "names": [
+        "tabor",
+        "tambourin",
+        "tamburo provenzale"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "roto-toms",
+      "en": "Roto-Toms",
+      "plural": "Roto-Toms",
+      "abbr": "Roto",
+      "pluralAbbr": "Roto",
+      "family": "percussion",
+      "names": [
+        "roto-toms",
+        "rototoms"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "timbales-latin",
+      "en": "Timbales",
+      "plural": "Timbales",
+      "abbr": "Timb.",
+      "pluralAbbr": "Timb.",
+      "family": "percussion",
+      "names": [],
+      "abbrs": []
+    },
+    {
+      "id": "piano",
+      "en": "Piano",
+      "plural": "Pianos",
+      "abbr": "Pno.",
+      "pluralAbbr": "Pno.",
+      "family": "keyboard",
+      "names": [
+        "forte piano",
+        "fortepiano",
+        "klavier",
+        "piano",
+        "pianoforte",
+        "pianoforte "
+      ],
+      "abbrs": [
+        "pf.",
+        "pno",
+        "pno."
+      ]
+    },
+    {
+      "id": "grand-piano",
+      "en": "Grand Piano",
+      "plural": "Grand Pianos",
+      "abbr": "Pno.",
+      "pluralAbbr": "Pno.",
+      "family": "keyboard",
+      "names": [
+        "flugel",
+        "grand piano",
+        "pianoforte a coda"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "harpsichord",
+      "en": "Harpsichord",
+      "plural": "Harpsichords",
+      "abbr": "Hpschd.",
+      "pluralAbbr": "Hpschd.",
+      "family": "keyboard",
+      "names": [
+        "cembalo",
+        "cembalo ",
+        "cembalo it",
+        "clave",
+        "clavecin",
+        "clavecin ",
+        "clavicembalo",
+        "clavicembalo ",
+        "cravo",
+        "harpsichord",
+        "kielflugel",
+        "klavecimbel"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "organ",
+      "en": "Organ",
+      "plural": "Organs",
+      "abbr": "Org.",
+      "pluralAbbr": "Org.",
+      "family": "keyboard",
+      "names": [
+        "organ",
+        "organo",
+        "organy",
+        "orgao",
+        "orgel",
+        "orgel ",
+        "orgue",
+        "varhany"
+      ],
+      "abbrs": [
+        "org."
+      ]
+    },
+    {
+      "id": "accordion",
+      "en": "Accordion",
+      "plural": "Accordions",
+      "abbr": "Acc.",
+      "pluralAbbr": "Acc.",
+      "family": "keyboard",
+      "names": [
+        "accordeon",
+        "accordion",
+        "acordeao",
+        "acordeon",
+        "akkordeon",
+        "fisarmonica",
+        "trekkspill"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "harp",
+      "en": "Harp",
+      "plural": "Harps",
+      "abbr": "Hp.",
+      "pluralAbbr": "Hps.",
+      "family": "plucked",
+      "names": [
+        "arpa",
+        "arpe",
+        "harfe",
+        "harfen",
+        "harp",
+        "harp ",
+        "harpa",
+        "harpas",
+        "harpe",
+        "harper",
+        "harpes",
+        "harps"
+      ],
+      "abbrs": [
+        "arpa",
+        "hp.",
+        "hrp."
+      ]
+    },
+    {
+      "id": "guitar",
+      "en": "Guitar",
+      "plural": "Guitars",
+      "abbr": "Gtr.",
+      "pluralAbbr": "Gtrs.",
+      "family": "plucked",
+      "names": [
+        "chitarra",
+        "chitarre",
+        "gitaar",
+        "gitar",
+        "gitara",
+        "gitarre",
+        "guitar",
+        "guitare",
+        "guitarra",
+        "guitars",
+        "kytara"
+      ],
+      "abbrs": [
+        "git.",
+        "gtr."
+      ]
+    },
+    {
+      "id": "electric-guitar",
+      "en": "Electric Guitar",
+      "plural": "Electric Guitars",
+      "abbr": "El. Gtr.",
+      "pluralAbbr": "El. Gtrs.",
+      "family": "plucked",
+      "names": [
+        "chitarra elettrica",
+        "e-gitarre",
+        "electric guitar",
+        "elektrische gitaar",
+        "guitare electrique",
+        "guitarra electrica",
+        "guitarra eletrica"
+      ],
+      "abbrs": [
+        "el. git.",
+        "el. gtr."
+      ]
+    },
+    {
+      "id": "bass-guitar",
+      "en": "Bass Guitar",
+      "plural": "Bass Guitars",
+      "abbr": "B. Gtr.",
+      "pluralAbbr": "B. Gtrs.",
+      "family": "plucked",
+      "names": [
+        "baixo eletrico",
+        "bajo electrico",
+        "bas-gitaar",
+        "basgitaar",
+        "bass guitar",
+        "basso elettrico",
+        "e-bass",
+        "guitare basse"
+      ],
+      "abbrs": [
+        "b. gtr.",
+        "bs. git."
+      ]
+    },
+    {
+      "id": "lute",
+      "en": "Lute",
+      "plural": "Lutes",
+      "abbr": "Lt.",
+      "pluralAbbr": "Lt.",
+      "family": "plucked",
+      "names": [
+        "alaude",
+        "laud",
+        "laute",
+        "liuto",
+        "luit",
+        "lute",
+        "luth"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "mandolin",
+      "en": "Mandolin",
+      "plural": "Mandolins",
+      "abbr": "Mand.",
+      "pluralAbbr": "Mand.",
+      "family": "plucked",
+      "names": [
+        "mandolin",
+        "mandolina",
+        "mandoline",
+        "mandoline ",
+        "mandolino"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "banjo",
+      "en": "Banjo",
+      "plural": "Banjos",
+      "abbr": "Bj.",
+      "pluralAbbr": "Bj.",
+      "family": "plucked",
+      "names": [
+        "banjo"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "bagpipes",
+      "en": "Bagpipes",
+      "plural": "Bagpipes",
+      "abbr": "Bagp.",
+      "pluralAbbr": "Bagp.",
+      "family": "woodwind",
+      "names": [
+        "bagpipe",
+        "bagpipes",
+        "cornamusa",
+        "cornemuse",
+        "doedelzak",
+        "dudelsack",
+        "gaita",
+        "sekke pipe",
+        "zampogna"
+      ],
+      "abbrs": [
+        "bagp.",
+        "cnm."
+      ]
+    },
+    {
+      "id": "violin",
+      "en": "Violin",
+      "plural": "Violins",
+      "abbr": "Vln.",
+      "pluralAbbr": "Vlns.",
+      "family": "strings",
+      "names": [
+        "fiol",
+        "fioler",
+        "fiolin",
+        "fioliner",
+        "geige",
+        "geigen",
+        "housle",
+        "skripka",
+        "skrzypce",
+        "violen",
+        "violin",
+        "violin ",
+        "violine",
+        "violinen",
+        "violines",
+        "violini",
+        "violino",
+        "violino principale",
+        "violino pt",
+        "violinos",
+        "violins",
+        "violon",
+        "violons",
+        "viool"
+      ],
+      "abbrs": [
+        "viol.",
+        "vl.",
+        "vln.",
+        "vlns",
+        "vlns.",
+        "vn."
+      ]
+    },
+    {
+      "id": "viola",
+      "en": "Viola",
+      "plural": "Violas",
+      "abbr": "Vla.",
+      "pluralAbbr": "Vlas.",
+      "family": "strings",
+      "names": [
+        "alt viol",
+        "altfiol",
+        "altfioler",
+        "alto",
+        "altos",
+        "altowka",
+        "altviolen",
+        "altviool",
+        "bratsche",
+        "bratschen",
+        "bratsj",
+        "bratsjer",
+        "viola",
+        "viola alt",
+        "violas",
+        "violas ",
+        "viole"
+      ],
+      "abbrs": [
+        "alt.",
+        "br.",
+        "vla.",
+        "vlas.",
+        "vle."
+      ]
+    },
+    {
+      "id": "cello",
+      "en": "Violoncello",
+      "plural": "Violoncellos",
+      "abbr": "Vc.",
+      "pluralAbbr": "Vcs.",
+      "family": "strings",
+      "names": [
+        "celli",
+        "cello",
+        "celloer",
+        "celloi",
+        "cellos",
+        "violoncel ",
+        "violoncell",
+        "violoncelle",
+        "violoncelles",
+        "violoncelli",
+        "violoncelli ",
+        "violoncello",
+        "violoncellos",
+        "violoncelo",
+        "violoncelos",
+        "violonchel",
+        "violonczela",
+        "wiolonczela"
+      ],
+      "abbrs": [
+        "celli",
+        "vc.",
+        "vcl.",
+        "vcs.",
+        "vlc.",
+        "vlcs",
+        "vlcs."
+      ]
+    },
+    {
+      "id": "double-bass",
+      "en": "Contrabass",
+      "plural": "Contrabasses",
+      "abbr": "Cb.",
+      "pluralAbbr": "Cbs.",
+      "family": "strings",
+      "names": [
+        "bassi",
+        "basso",
+        "contrabaixo",
+        "contrabaixos",
+        "contrabajo",
+        "contrabajos",
+        "contrabas",
+        "contrabass",
+        "contrabassen",
+        "contrabasses",
+        "contrabasso",
+        "contrabbassi",
+        "contrabbasso",
+        "contrebasse",
+        "contrebasses",
+        "double bass",
+        "double basses",
+        "kontrabas",
+        "kontrabas pl",
+        "kontrabass",
+        "kontrabasse",
+        "kontrabasser",
+        "kontrabasy"
+      ],
+      "abbrs": [
+        "bs.",
+        "c. b.",
+        "c.b.",
+        "cb.",
+        "cbs.",
+        "db.",
+        "k. b.",
+        "kb."
+      ]
+    },
+    {
+      "id": "strings",
+      "en": "Strings",
+      "plural": "Strings",
+      "abbr": "Str.",
+      "pluralAbbr": "Str.",
+      "family": "strings",
+      "names": [
+        "archi",
+        "cordas",
+        "cordes",
+        "cuerdas",
+        "smyccove",
+        "smyczki",
+        "streicher",
+        "strenger",
+        "strijkers",
+        "string orchestra",
+        "strings"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "viola-damore",
+      "en": "Viola d'Amore",
+      "plural": "Violas d'Amore",
+      "abbr": "Vla. d'Am.",
+      "pluralAbbr": "Vla. d'Am.",
+      "family": "strings",
+      "names": [
+        "viola d'amore",
+        "viola damore"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "viol",
+      "en": "Viol",
+      "plural": "Viols",
+      "abbr": "Vl.",
+      "pluralAbbr": "Vls.",
+      "family": "strings",
+      "names": [
+        "gambe",
+        "viol",
+        "viola da gamba",
+        "viole da gamba"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "soprano",
+      "en": "Soprano",
+      "plural": "Sopranos",
+      "abbr": "S.",
+      "pluralAbbr": "S.",
+      "family": "voice",
+      "names": [
+        "sopran",
+        "soprani",
+        "soprano",
+        "sopranos"
+      ],
+      "abbrs": [
+        "s.",
+        "sop."
+      ]
+    },
+    {
+      "id": "mezzo",
+      "en": "Mezzo-Soprano",
+      "plural": "Mezzo-Sopranos",
+      "abbr": "Mzs.",
+      "pluralAbbr": "Mzs.",
+      "family": "voice",
+      "names": [
+        "mevrouw",
+        "mezzo",
+        "mezzo soprano",
+        "mezzo-soprano",
+        "mezzosoprano",
+        "mezzosoprano "
+      ],
+      "abbrs": [
+        "mz.",
+        "mzs."
+      ]
+    },
+    {
+      "id": "alto-voice",
+      "en": "Alto",
+      "plural": "Altos",
+      "abbr": "A.",
+      "pluralAbbr": "A.",
+      "family": "voice",
+      "names": [
+        "alt",
+        "alto voice",
+        "contralti",
+        "contralto"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "tenor",
+      "en": "Tenor",
+      "plural": "Tenors",
+      "abbr": "T.",
+      "pluralAbbr": "T.",
+      "family": "voice",
+      "names": [
+        "tenor",
+        "tenor ",
+        "tenore",
+        "tenorer",
+        "tenori",
+        "tenors"
+      ],
+      "abbrs": [
+        "t.",
+        "ten."
+      ]
+    },
+    {
+      "id": "baritone-voice",
+      "en": "Baritone",
+      "plural": "Baritones",
+      "abbr": "Bar.",
+      "pluralAbbr": "Bars.",
+      "family": "voice",
+      "names": [
+        "bariton",
+        "baritono"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "bass-voice",
+      "en": "Bass",
+      "plural": "Basses",
+      "abbr": "B.",
+      "pluralAbbr": "B.",
+      "family": "voice",
+      "names": [
+        "bajo",
+        "basse",
+        "basso cantante",
+        "basso voice"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "voice",
+      "en": "Voice",
+      "plural": "Voices",
+      "abbr": "Vo.",
+      "pluralAbbr": "Vo.",
+      "family": "voice",
+      "names": [
+        "stem",
+        "stimme",
+        "voce",
+        "voci",
+        "voice",
+        "voices",
+        "voix",
+        "voz"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "choir",
+      "en": "Choir",
+      "plural": "Choirs",
+      "abbr": "Ch.",
+      "pluralAbbr": "Ch.",
+      "family": "voice",
+      "names": [
+        "choeur",
+        "choir",
+        "chor",
+        "chorus",
+        "chur",
+        "cori",
+        "coro",
+        "coro es",
+        "koor",
+        "kor"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "boy-soprano",
+      "en": "Boy Soprano",
+      "plural": "Boy Sopranos",
+      "abbr": "Boy S.",
+      "pluralAbbr": "Boy S.",
+      "family": "voice",
+      "names": [
+        "boy soprano",
+        "garcon soprano",
+        "knabensopran",
+        "soprano ragazzo"
+      ],
+      "abbrs": [
+        "s. g."
+      ]
+    },
+    {
+      "id": "band",
+      "en": "Band",
+      "plural": "Bands",
+      "abbr": "Band",
+      "pluralAbbr": "Band",
+      "family": "other",
+      "names": [
+        "band",
+        "banda",
+        "banda sul palco",
+        "buhnenmusik",
+        "musique de scene"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "floor-tom-low",
+      "en": "Low Floor Tom",
+      "plural": "Low Floor Toms",
+      "abbr": "L. Fl. Tom",
+      "pluralAbbr": "L. Fl. Tom",
+      "family": "percussion",
+      "names": [
+        "lage floor tom"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "floor-tom-high",
+      "en": "High Floor Tom",
+      "plural": "High Floor Toms",
+      "abbr": "H. Fl. Tom",
+      "pluralAbbr": "H. Fl. Tom",
+      "family": "percussion",
+      "names": [
+        "hoge floor tom"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "tom-low",
+      "en": "Low Tom",
+      "plural": "Low Toms",
+      "abbr": "L. Tom",
+      "pluralAbbr": "L. Tom",
+      "family": "percussion",
+      "names": [
+        "lage tom"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "tom-high",
+      "en": "High Tom",
+      "plural": "High Toms",
+      "abbr": "H. Tom",
+      "pluralAbbr": "H. Tom",
+      "family": "percussion",
+      "names": [
+        "hoge tom"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "tom-mid",
+      "en": "Mid Tom",
+      "plural": "Mid Toms",
+      "abbr": "M. Tom",
+      "pluralAbbr": "M. Tom",
+      "family": "percussion",
+      "names": [
+        "middentom",
+        "midden tom"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "chinese-cymbal",
+      "en": "Chinese Cymbal",
+      "plural": "Chinese Cymbals",
+      "abbr": "Chin. Cym.",
+      "pluralAbbr": "Chin. Cym.",
+      "family": "percussion",
+      "names": [
+        "chinees bekken",
+        "china cymbal",
+        "piatto cinese",
+        "chinabecken"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "bass-drum-acoustic",
+      "en": "Acoustic Bass Drum",
+      "plural": "Acoustic Bass Drums",
+      "abbr": "Ac. BD",
+      "pluralAbbr": "Ac. BD",
+      "family": "percussion",
+      "names": [
+        "akoestische basdrum"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "ride-cymbal",
+      "en": "Ride Cymbal",
+      "plural": "Ride Cymbals",
+      "abbr": "Ride",
+      "pluralAbbr": "Ride",
+      "family": "percussion",
+      "names": [
+        "ridebekken",
+        "piatto ride"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "crash-cymbal",
+      "en": "Crash Cymbal",
+      "plural": "Crash Cymbals",
+      "abbr": "Crash",
+      "pluralAbbr": "Crash",
+      "family": "percussion",
+      "names": [
+        "crashbekken"
+      ],
+      "abbrs": []
+    },
+    {
+      "id": "hi-hat",
+      "en": "Hi-Hat",
+      "plural": "Hi-Hats",
+      "abbr": "HH",
+      "pluralAbbr": "HH",
+      "family": "percussion",
+      "names": [
+        "hihat",
+        "hi hat",
+        "charleston"
+      ],
+      "abbrs": []
+    }
+  ],
+  "phrases": {
+    "Donnermaschine\n(Thunder)": "Thunder Machine",
+    "Donnermaschine (Thunder)": "Thunder Machine",
+    "Donnermaschine": "Thunder Machine",
+    "K.B.Tb.\n(Cb. Tb.)": "Cb. Tba.",
+    "K.B.Tb.": "Cb. Tba.",
+    "GC con.": "Con. BD",
+    "Con. bs.dr.": "Con. BD",
+    "S. g.": "Boy S.",
+    "Tbn. B": "B. Tbn.",
+    "Tbn. B.": "B. Tbn.",
+    "Schellen.": "Jingles",
+    "Schellen": "Jingles",
+    "Schellen.\n(Jingles.)": "Jingles",
+    "Pist. I": "Cnt. I",
+    "Pist. II": "Cnt. II",
+    "Kl. Fl.": "Picc.",
+    "Canon": "Cannon",
+    "C. Bassi": "Contrabasses",
+    "C.Bassi": "Contrabasses",
+    "Kl. Fl.\n(Picc.)\nI": "Picc.\nI",
+    "Kl. Fl.\n(Picc.)\nII": "Picc.\nII",
+    "Gr. Fl.\n(Fl.)\nI": "Fl.\nI",
+    "Gr. Fl.\n(Fl.)\nII": "Fl.\nII",
+    "Gr. Fl.\n(Fl.)\nIII": "Fl.\nIII",
+    "Becken.\n(Cym.)": "Cym.",
+    "6 Harfen\n(Hrp.)": "6 Hrp.",
+    "6 Harfen\n(Harp)": "6 Harps"
+  },
+  "directionPhrases": {
+    "Schellen.": "Jingles",
+    "Schellen": "Jingles"
+  },
+  "contextAbbrs": [
+    {
+      "abbr": "Cl.",
+      "instrument": "bells",
+      "to": "Bells",
+      "whenPartNameContains": [
+        "cloche",
+        "bell",
+        "campane",
+        "glocke",
+        "campana"
+      ]
+    },
+    {
+      "abbr": "Cn.",
+      "instrument": "horn",
+      "to": "Hn.",
+      "whenPartNameContains": [
+        "horn",
+        "corno",
+        "cor ",
+        "trompa",
+        "hoorn"
+      ]
+    },
+    {
+      "abbr": "Bs.",
+      "instrument": "double-bass",
+      "to": "Cb.",
+      "whenPartNameContains": [
+        "bass",
+        "bassi",
+        "contrabass",
+        "kontrabass"
+      ]
+    },
+    {
+      "abbr": "Alt.",
+      "instrument": "viola",
+      "to": "Vla.",
+      "whenPartNameContains": [
+        "alto",
+        "viola",
+        "bratsch"
+      ]
+    },
+    {
+      "abbr": "C. A.",
+      "instrument": "english-horn",
+      "to": "E. Hn.",
+      "whenPartNameContains": [
+        "cor anglais",
+        "english horn"
+      ]
+    },
+    {
+      "abbr": "Tr.",
+      "instrument": "trumpet",
+      "to": "Tpt.",
+      "whenPartNameContains": [
+        "trombe",
+        "tromba",
+        "trumpet",
+        "tromp"
+      ]
+    },
+    {
+      "abbr": "Cor.",
+      "instrument": "horn",
+      "to": "Hn.",
+      "whenPartNameContains": [
+        "corn",
+        "horn",
+        "trompa",
+        "hoorn"
+      ]
+    },
+    {
+      "abbr": "A. Vln.",
+      "instrument": "viola",
+      "to": "Vla.",
+      "whenPartNameContains": [
+        "altvio",
+        "viola"
+      ]
+    },
+    {
+      "abbr": "Ca. Bsn.",
+      "instrument": "double-bass",
+      "to": "Cb.",
+      "whenPartNameContains": [
+        "contrabas",
+        "kontrabas"
+      ]
+    }
+  ],
+  "soloTitlePatterns": [
+    "string\\s+quartet",
+    "string\\s*quartett?e?",
+    "streichquartett",
+    "quatuor\\s+(?:a|à)\\s+cordes",
+    "quartetto\\s+(?:d['’]?\\s*archi|per\\s+archi|di\\s+archi)",
+    "cuarteto\\s+de\\s+cuerdas?",
+    "quarteto\\s+de\\s+cordas",
+    "strijkkwartet",
+    "strykekvartett",
+    "str[aå]kkvartett",
+    "strygekvartet",
+    "kwartet\\s+smyczkowy",
+    "smyccovy\\s+kvartet",
+    "strunnyj\\s+kvartet",
+    "quartetto\\s+d\\s+archi",
+    "solo\\s+violin",
+    "violin\\s+solo",
+    "violino\\s+solo",
+    "solo\\s+violino",
+    "violine\\s+solo",
+    "solo\\s*[- ]?\\s*violine",
+    "violon\\s+seul",
+    "seul\\s+violon",
+    "solo\\s+de\\s+viol[ií]n",
+    "viol[ií]n\\s+solo",
+    "violino\\s+solo",
+    "solo\\s+viool",
+    "fiolin\\s+solo",
+    "soloviolin",
+    "solo\\s+viola",
+    "viola\\s+solo",
+    "bratsche\\s+solo",
+    "solo\\s+bratsche",
+    "alto\\s+seul",
+    "viola\\s+sola",
+    "solo\\s+de\\s+viola",
+    "solo\\s+cello",
+    "cello\\s+solo",
+    "solo\\s+violoncello",
+    "violoncello\\s+solo",
+    "solo\\s+violoncelle",
+    "violoncelle\\s+seul",
+    "violoncelo\\s+solo",
+    "solo\\s+de\\s+violonchelo",
+    "violonchelo\\s+solo",
+    "solo\\s+violoncel",
+    "solocello",
+    "solo\\s+(?:double\\s+)?bass\\b",
+    "(?:double\\s+)?bass\\s+solo",
+    "kontrabass\\s+solo",
+    "solo\\s+kontrabass",
+    "contrabbasso\\s+solo",
+    "contrabasso\\s+solo",
+    "contrebasse\\s+seul",
+    "solo\\s+contrebasse",
+    "contrabajo\\s+solo",
+    "contrabaixo\\s+solo"
+  ],
+  "soloPartWords": [
+    "solo",
+    "soli",
+    "principale",
+    "solista",
+    "solist",
+    "soliste",
+    "seul",
+    "sola",
+    "concertante"
+  ],
+  "translationOverridesForSolo": {
+    "violino principale": "Solo Violin",
+    "v. p.": "Solo Vln."
+  }
+}

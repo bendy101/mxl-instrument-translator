@@ -1,0 +1,43 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="MxlTranslator.MainWindow"
+        Title="MXL Translator"
+        Width="900" Height="640" MinWidth="640" MinHeight="420"
+        DragDrop.AllowDrop="True">
+  <DockPanel Margin="12">
+    <Border DockPanel.Dock="Top" BorderBrush="#C2185B" BorderThickness="2" CornerRadius="8" Padding="14" Margin="0,0,0,10"
+            Background="#11C2185B">
+      <StackPanel>
+        <TextBlock FontSize="18" FontWeight="SemiBold" Text="Drop .mxl / .musicxml files or a folder here"/>
+        <TextBlock TextWrapping="Wrap" Margin="0,4,0,0"
+                   Text="Instrument names are translated to English for NotePerformer (Dorico), and orchestral string parts are marked as sections. Copies are saved in a 'translated' folder next to each file. Your originals are never changed."/>
+      </StackPanel>
+    </Border>
+    <WrapPanel DockPanel.Dock="Top" Margin="0,0,0,8">
+      <Button x:Name="AddFilesBtn" Content="Add files…" Margin="0,0,6,6"/>
+      <Button x:Name="AddFolderBtn" Content="Add folder…" Margin="0,0,6,6"/>
+      <Button x:Name="RunBtn" Content="Translate" Margin="0,0,6,6" IsEnabled="False"/>
+      <Button x:Name="ClearBtn" Content="Clear list" Margin="0,0,18,6"/>
+      <Button x:Name="SendToBtn" Content="Add to Windows 'Send to' menu" Margin="0,0,6,6"/>
+      <Button x:Name="OpenTableBtn" Content="Edit translation table" Margin="0,0,6,6"/>
+      <Button x:Name="SaveLogBtn" Content="Save log…" Margin="0,0,6,6"/>
+    </WrapPanel>
+    <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="0,0,0,8" Spacing="16">
+      <CheckBox x:Name="SubfoldersChk" Content="Include subfolders"/>
+      <CheckBox x:Name="DirectionsChk" Content="Translate instrument-change directions" IsChecked="True"/>
+      <CheckBox x:Name="SectionsChk" Content="Strings → sections" IsChecked="True"/>
+    </StackPanel>
+    <TextBlock x:Name="StatusText" DockPanel.Dock="Bottom" Margin="0,8,0,0" TextWrapping="Wrap" Text="Ready."/>
+    <Grid ColumnDefinitions="280,*">
+      <DockPanel Grid.Column="0" Margin="0,0,8,0">
+        <TextBlock DockPanel.Dock="Top" Text="Files / folders to process" FontWeight="SemiBold" Margin="0,0,0,4"/>
+        <ListBox x:Name="InputList"/>
+      </DockPanel>
+      <DockPanel Grid.Column="1">
+        <TextBlock DockPanel.Dock="Top" Text="Log" FontWeight="SemiBold" Margin="0,0,0,4"/>
+        <TextBox x:Name="LogBox" IsReadOnly="True" AcceptsReturn="True" TextWrapping="NoWrap"
+                 ScrollViewer.HorizontalScrollBarVisibility="Auto" FontFamily="Consolas, Menlo, monospace" FontSize="12"/>
+      </DockPanel>
+    </Grid>
+  </DockPanel>
+</Window>

@@ -1,0 +1,10 @@
+<Project>
+  <PropertyGroup>
+    <!-- The box's SDK copy lacks Microsoft.Build.Tasks.Git/build; SourceLink is not needed. -->
+    <SuppressImplicitGitSourceLink>true</SuppressImplicitGitSourceLink>
+    <EnableSourceControlManagerQueries>false</EnableSourceControlManagerQueries>
+    <EnableSourceLink>false</EnableSourceLink>
+    <EnableNETAnalyzers>false</EnableNETAnalyzers>
+    <RunAnalyzers>false</RunAnalyzers>
+  </PropertyGroup>
+</Project>
